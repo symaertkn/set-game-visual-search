@@ -1,0 +1,25 @@
+# R and RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Research data
+data/
+raw_data/
+processed_data/
+*.rds
+*.RData
+*.csv
+*.sav
+*.xlsx
+
+# Temporary and system files
+.DS_Store
+Thumbs.db
+*.log
+
+# Local configuration
+.Renviron
+.env
